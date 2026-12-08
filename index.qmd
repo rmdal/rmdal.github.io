@@ -29,6 +29,7 @@ Welcome to the new MDAL Computing site. This site is dedicated to providing reso
 -   Sandpiles with Python - Part 1 ([site](https://rmdal.github.io/sandpile/part1.html) or [colab notebook](https://colab.research.google.com/github/rmdal/sandpile/blob/master/docs/sandpile_part1.ipynb))
 -   Sandpiles with Python - Part 2 ([site](https://rmdal.github.io/sandpile/part2.html) or [colab notebook](https://colab.research.google.com/github/rmdal/sandpile/blob/master/docs/sandpile_part2.ipynb))
 -   Beginner Music Theory with Python ([colab notebook](https://colab.research.google.com/github/rmdal/mt-py/blob/master/pub/music_theory_from_scratch.ipynb))
+-   Sips of Python (colab notebooks, [1](https://colab.research.google.com/github/rmdal/py-sips/blob/master/sip_01.ipynb), [2](https://colab.research.google.com/github/rmdal/py-sips/blob/master/sip_02.ipynb))
 
 ------------------------------------------------------------------------
 
